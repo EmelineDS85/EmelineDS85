@@ -13,7 +13,7 @@
 
 - 🎹 Je fais des activités extra scolaires tel que **le piano et la danse**
 
-- 📫 Vous pouvez me contactez via mon email **...**
+- 📫 Vous pouvez me contactez via mon email **emelineds85@gmail.com**
 
 
 <h3 align="left">Les outils et languages de programation que j'utilisent :</h3>
