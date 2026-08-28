@@ -1,5 +1,5 @@
-## <h1 align="center"><img src="https://readme-typing-svg.demolab.com?font=Inconsolata&weight=500&size=50&duration=4000&pause=300&color=BD0000&center=true&multiline=true&repeat=false&random=false&width=1300&height=70&lines=Bonjour+je+suis+Emeline" width="70%"/></h1>
-## <h3 align="center"><img src="https://readme-typing-svg.demolab.com?font=Inconsolata&weight=500&size=50&duration=4000&pause=300&color=BD0000&center=true&multiline=true&repeat=false&random=false&width=1300&height=140&lines=Une+lycenne+en+terminal+passionnee+de+programmation+%E2%99%A1" width="70%"/></h3>
+## <h1 align="center"><img src="https://readme-typing-svg.demolab.com?font=Inconsolata&weight=50&size=50&duration=4000&pause=300&color=BD0000&center=true&multiline=true&repeat=false&random=false&width=1300&height=70&lines=Bonjour+je+suis+Emeline" width="70%"/></h1>
+## <img src="https://readme-typing-svg.demolab.com?font=Inconsolata&weight=500&size=47&duration=4000&pause=300&color=BD0000&center=true&multiline=true&repeat=false&random=false&width=1300&height=140&lines=Une+lycenne+en+terminal+passionnee+de+programmation+%E2%99%A1" width="70%"/>
 
 - 🏫 Je suis en **Terminale générale**
 
