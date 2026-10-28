@@ -1,12 +1,12 @@
-## <h1 align="center"><img src="https://readme-typing-svg.demolab.com?font=Inconsolata&weight=50&size=50&duration=4000&pause=300&color=BD0000&center=true&multiline=true&repeat=false&random=false&width=1500&height=170&lines=Bonjour,+je+suis+Emeline+!;Une+lyc%C3%A9enne+en+terminale+passionn%C3%A9e+de+programmation+%E2%99%A1" width="70%"/></h1>
+## <h1 align="center"><img src="https://readme-typing-svg.demolab.com?font=Inconsolata&weight=50&size=50&duration=4000&pause=300&color=BD0000&center=true&multiline=true&repeat=false&random=false&width=1500&height=170&lines=Bonjour,+je+suis+Emeline+!;Une+lyc%C3%A9enne+passionn%C3%A9e+de+programmation+%F0%9F%98%84" width="70%"/></h1>
 
 - 🏫 Je suis en **Terminale générale**
 
 - 🧪 En **première générale** j'avais comme spécialités **Physique Chimie, NSI et Maths**
 
-- 💻 J'ai gardé **NSI et Maths**
-
 - 🎭 J'avais l'option **Théâtre**
+
+- 💻 J'ai gardé **NSI et Maths**
 
 - ➗ Maintenant j'ai l'option **Maths Experte**
 
